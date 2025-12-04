@@ -1,0 +1,144 @@
+[
+  {
+    "title": "Classic Cotton T-Shirt",
+    "description": "Premium quality cotton t-shirt with a comfortable fit. Perfect for everyday wear.",
+    "category": "men",
+    "price": 799,
+    "rating": 4.5,
+    "tags": ["casual", "cotton", "basic"],
+    "is_featured": true,
+    "images": [
+      "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500",
+      "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=500"
+    ],
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "colors": [
+      {"name": "Black", "hex": "#000000"},
+      {"name": "White", "hex": "#FFFFFF"},
+      {"name": "Navy", "hex": "#000080"}
+    ],
+    "stock_by_variant": {
+      "S_Black": 15, "M_Black": 20, "L_Black": 18, "XL_Black": 12, "XXL_Black": 8,
+      "S_White": 15, "M_White": 20, "L_White": 18, "XL_White": 12, "XXL_White": 8,
+      "S_Navy": 10, "M_Navy": 15, "L_Navy": 12, "XL_Navy": 10, "XXL_Navy": 5
+    }
+  },
+  {
+    "title": "Slim Fit Denim Jeans",
+    "description": "Stylish slim fit jeans made from premium denim. Features a modern cut and comfortable stretch.",
+    "category": "men",
+    "price": 2499,
+    "rating": 4.7,
+    "tags": ["denim", "jeans", "casual"],
+    "is_featured": true,
+    "images": [
+      "https://images.unsplash.com/photo-1542272604-787c3835535d?w=500",
+      "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=500"
+    ],
+    "sizes": ["28", "30", "32", "34", "36"],
+    "colors": [
+      {"name": "Blue", "hex": "#4169E1"},
+      {"name": "Black", "hex": "#000000"}
+    ],
+    "stock_by_variant": {
+      "28_Blue": 10, "30_Blue": 15, "32_Blue": 20, "34_Blue": 15, "36_Blue": 10,
+      "28_Black": 8, "30_Black": 12, "32_Black": 18, "34_Black": 12, "36_Black": 8
+    }
+  },
+  {
+    "title": "Formal Dress Shirt",
+    "description": "Elegant formal shirt perfect for office and special occasions. Made from breathable fabric.",
+    "category": "men",
+    "price": 1499,
+    "rating": 4.6,
+    "tags": ["formal", "shirt", "office"],
+    "is_featured": false,
+    "images": [
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=500",
+      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=500"
+    ],
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": [
+      {"name": "White", "hex": "#FFFFFF"},
+      {"name": "Light Blue", "hex": "#ADD8E6"},
+      {"name": "Pink", "hex": "#FFC0CB"}
+    ],
+    "stock_by_variant": {
+      "S_White": 12, "M_White": 18, "L_White": 15, "XL_White": 10,
+      "S_Light Blue": 10, "M_Light Blue": 15, "L_Light Blue": 12, "XL_Light Blue": 8,
+      "S_Pink": 8, "M_Pink": 12, "L_Pink": 10, "XL_Pink": 6
+    }
+  },
+  {
+    "title": "Floral Summer Dress",
+    "description": "Beautiful floral print dress perfect for summer. Lightweight and comfortable fabric.",
+    "category": "women",
+    "price": 1899,
+    "rating": 4.8,
+    "tags": ["dress", "summer", "floral"],
+    "is_featured": true,
+    "images": [
+      "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=500",
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=500"
+    ],
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "colors": [
+      {"name": "Pink", "hex": "#FFC0CB"},
+      {"name": "Blue", "hex": "#87CEEB"},
+      {"name": "Yellow", "hex": "#FFD700"}
+    ],
+    "stock_by_variant": {
+      "XS_Pink": 8, "S_Pink": 15, "M_Pink": 20, "L_Pink": 15, "XL_Pink": 10,
+      "XS_Blue": 8, "S_Blue": 15, "M_Blue": 18, "L_Blue": 12, "XL_Blue": 8,
+      "XS_Yellow": 6, "S_Yellow": 12, "M_Yellow": 15, "L_Yellow": 10, "XL_Yellow": 6
+    }
+  },
+  {
+    "title": "High-Waisted Skinny Jeans",
+    "description": "Trendy high-waisted skinny jeans with excellent stretch. Flattering fit for all body types.",
+    "category": "women",
+    "price": 2199,
+    "rating": 4.6,
+    "tags": ["jeans", "denim", "skinny"],
+    "is_featured": true,
+    "images": [
+      "https://images.unsplash.com/photo-1584370848010-d7fe6bc767ec?w=500",
+      "https://images.unsplash.com/photo-1582418702059-97ebafb35d09?w=500"
+    ],
+    "sizes": ["24", "26", "28", "30", "32"],
+    "colors": [
+      {"name": "Dark Blue", "hex": "#00008B"},
+      {"name": "Black", "hex": "#000000"},
+      {"name": "Light Blue", "hex": "#ADD8E6"}
+    ],
+    "stock_by_variant": {
+      "24_Dark Blue": 10, "26_Dark Blue": 15, "28_Dark Blue": 20, "30_Dark Blue": 15, "32_Dark Blue": 10,
+      "24_Black": 10, "26_Black": 15, "28_Black": 18, "30_Black": 12, "32_Black": 8,
+      "24_Light Blue": 8, "26_Light Blue": 12, "28_Light Blue": 15, "30_Light Blue": 10, "32_Light Blue": 6
+    }
+  },
+  {
+    "title": "Kids Graphic T-Shirt",
+    "description": "Fun graphic t-shirt for kids. Soft cotton fabric with vibrant prints.",
+    "category": "kids",
+    "price": 599,
+    "rating": 4.5,
+    "tags": ["kids", "tshirt", "casual"],
+    "is_featured": true,
+    "images": [
+      "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?w=500",
+      "https://images.unsplash.com/photo-1503944583220-79d8926ad5e2?w=500"
+    ],
+    "sizes": ["2-3Y", "4-5Y", "6-7Y", "8-9Y", "10-11Y"],
+    "colors": [
+      {"name": "Red", "hex": "#FF0000"},
+      {"name": "Blue", "hex": "#0000FF"},
+      {"name": "Green", "hex": "#008000"}
+    ],
+    "stock_by_variant": {
+      "2-3Y_Red": 15, "4-5Y_Red": 20, "6-7Y_Red": 18, "8-9Y_Red": 15, "10-11Y_Red": 12,
+      "2-3Y_Blue": 15, "4-5Y_Blue": 20, "6-7Y_Blue": 18, "8-9Y_Blue": 15, "10-11Y_Blue": 12,
+      "2-3Y_Green": 12, "4-5Y_Green": 18, "6-7Y_Green": 15, "8-9Y_Green": 12, "10-11Y_Green": 10
+    }
+  }
+]

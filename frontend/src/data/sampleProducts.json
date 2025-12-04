@@ -1,0 +1,172 @@
+[
+  {
+    "id": 1,
+    "title": "Floral Summer Dress",
+    "description": "Beautiful floral print dress perfect for summer. Lightweight and comfortable fabric.",
+    "category": "women",
+    "price": 1899,
+    "rating": 4.8,
+    "stock": 45,
+    "tags": ["dress", "summer", "floral"],
+    "is_featured": true,
+    "images": [
+      "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=800",
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=800"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "High-Waisted Skinny Jeans",
+    "description": "Trendy high-waisted skinny jeans with excellent stretch. Flattering fit for all body types.",
+    "category": "women",
+    "price": 2199,
+    "rating": 4.6,
+    "stock": 32,
+    "tags": ["jeans", "denim", "skinny"],
+    "is_featured": true,
+    "images": [
+      "https://images.unsplash.com/photo-1584370848010-d7fe6bc767ec?w=800",
+      "https://images.unsplash.com/photo-1582418702059-97ebafb35d09?w=800"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Elegant Silk Blouse",
+    "description": "Luxurious silk blouse with delicate detailing. Perfect for office or evening wear.",
+    "category": "women",
+    "price": 2499,
+    "rating": 4.9,
+    "stock": 18,
+    "tags": ["blouse", "silk", "elegant"],
+    "is_featured": true,
+    "images": [
+      "https://images.unsplash.com/photo-1564257577-4f0b4c8c8f8c?w=800"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Leather Crossbody Bag",
+    "description": "Premium leather crossbody bag with adjustable strap. Compact yet spacious design.",
+    "category": "accessories",
+    "price": 3499,
+    "rating": 4.7,
+    "stock": 25,
+    "tags": ["bag", "leather", "crossbody"],
+    "is_featured": true,
+    "images": [
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=800"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Statement Gold Necklace",
+    "description": "Bold gold-plated statement necklace. Adds elegance to any outfit.",
+    "category": "accessories",
+    "price": 1299,
+    "rating": 4.5,
+    "stock": 40,
+    "tags": ["jewelry", "necklace", "gold"],
+    "is_featured": true,
+    "images": [
+      "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=800"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Designer Sunglasses",
+    "description": "Chic designer sunglasses with UV protection. Perfect for sunny days.",
+    "category": "accessories",
+    "price": 1899,
+    "rating": 4.6,
+    "stock": 30,
+    "tags": ["sunglasses", "designer", "eyewear"],
+    "is_featured": true,
+    "images": [
+      "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=800"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Maxi Evening Gown",
+    "description": "Stunning floor-length evening gown. Perfect for special occasions.",
+    "category": "women",
+    "price": 4999,
+    "rating": 4.9,
+    "stock": 12,
+    "tags": ["gown", "evening", "formal"],
+    "is_featured": true,
+    "images": [
+      "https://images.unsplash.com/photo-1566174053879-31528523f8ae?w=800"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Cashmere Scarf",
+    "description": "Soft cashmere scarf in multiple colors. Luxurious warmth and style.",
+    "category": "accessories",
+    "price": 2199,
+    "rating": 4.8,
+    "stock": 35,
+    "tags": ["scarf", "cashmere", "winter"],
+    "is_featured": false,
+    "images": [
+      "https://images.unsplash.com/photo-1520903920243-00d872a2d1c9?w=800"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Casual White Sneakers",
+    "description": "Comfortable white sneakers for everyday wear. Classic and versatile.",
+    "category": "accessories",
+    "price": 2999,
+    "rating": 4.7,
+    "stock": 50,
+    "tags": ["shoes", "sneakers", "casual"],
+    "is_featured": false,
+    "images": [
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=800"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Bohemian Maxi Skirt",
+    "description": "Flowing bohemian maxi skirt with vibrant patterns. Perfect for summer.",
+    "category": "women",
+    "price": 1699,
+    "rating": 4.5,
+    "stock": 28,
+    "tags": ["skirt", "bohemian", "maxi"],
+    "is_featured": false,
+    "images": [
+      "https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?w=800"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Leather Ankle Boots",
+    "description": "Stylish leather ankle boots with block heel. Perfect for fall and winter.",
+    "category": "accessories",
+    "price": 3999,
+    "rating": 4.8,
+    "stock": 22,
+    "tags": ["boots", "leather", "shoes"],
+    "is_featured": false,
+    "images": [
+      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=800"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Knit Cardigan",
+    "description": "Cozy knit cardigan in neutral tones. Perfect layering piece.",
+    "category": "women",
+    "price": 1999,
+    "rating": 4.6,
+    "stock": 38,
+    "tags": ["cardigan", "knit", "layering"],
+    "is_featured": false,
+    "images": [
+      "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=800"
+    ]
+  }
+]
